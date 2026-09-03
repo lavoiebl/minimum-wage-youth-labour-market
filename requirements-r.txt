@@ -1,0 +1,16 @@
+# Direct R package dependencies
+#
+# Key versions printed by the validated notebook are recorded in
+# docs/REPRODUCIBILITY.md.
+
+DBI
+data.table
+dplyr
+dqrng
+duckdb
+fixest
+fwildclusterboot
+ggplot2
+lubridate
+readr
+readxl

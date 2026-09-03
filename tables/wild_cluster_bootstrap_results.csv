@@ -1,0 +1,4 @@
+"outcome","coefficient","wild_bootstrap_p_value","confidence_interval_lower","confidence_interval_upper"
+"Employment gap",-4.1612,0.2133,-9.7511,4.5542
+"Participation gap",-3.062,0.1657,-7.5232,1.9969
+"Unemployment gap",1.6865,0.4301,-5.7529,4.9144

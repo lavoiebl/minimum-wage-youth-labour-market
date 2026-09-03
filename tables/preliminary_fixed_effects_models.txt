@@ -1,0 +1,15 @@
+                      employment_g.. participation_g.. unemployment_g..
+                      Employment gap Participation gap Unemployment gap
+Dependent Var.:       employment_gap participation_gap unemployment_gap
+                                                                       
+Log real minimum wage -4.161 (2.533)    -3.062 (1.894)    1.686 (1.787)
+Fixed-Effects:        -------------- ----------------- ----------------
+province_code                    Yes               Yes              Yes
+survey_date                      Yes               Yes              Yes
+_____________________ ______________ _________________ ________________
+S.E.: Clustered       by: province.. by: province_code by: province_c..
+Observations                   2,400             2,400            2,400
+R2                           0.70009           0.74635          0.44788
+Within R2                    0.00438           0.00324          0.00135
+---
+Signif. codes: 0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
