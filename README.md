@@ -2,9 +2,11 @@
 
 [![Notebook smoke check](https://github.com/lavoiebl/minimum-wage-youth-labour-market/actions/workflows/notebook-smoke-check.yml/badge.svg)](https://github.com/lavoiebl/minimum-wage-youth-labour-market/actions/workflows/notebook-smoke-check.yml)
 
-An R econometrics project examining how provincial minimum-wage changes are associated with labour-market outcomes for young adults in Canada. The analysis uses Statistics Canada Labour Force Survey public-use microdata from January 2006 through December 2025 and supplements the R workflow with DuckDB SQL validation.
+This project examines how provincial minimum-wage changes are associated with labour-market outcomes for Canadian adults aged 20–24 relative to adults aged 30–54. It links Statistics Canada Labour Force Survey public-use microdata to historical minimum-wage rates and provincial CPI to construct a survey-weighted monthly panel covering 10 provinces from 2006 to 2025. The analysis uses province and month fixed effects to estimate associations for five youth–prime-age outcome gaps, with Webb wild cluster bootstrap inference for the three main rate outcomes given the small number of provincial clusters.
 
-> **Project status:** The complete notebook was executed in Google Colab from a clean R runtime. All 367 code cells ran, no error outputs remained, and the final notebook audit passed 13 of 13 checks.
+In the baseline model, a 10% higher real minimum wage was associated with a 0.40 percentage-point decline in the youth-minus-prime-age employment-rate gap. The estimate was imprecise (Webb bootstrap p = 0.213).
+
+[Executed notebook](notebooks/minimum_wage_youth_labour_market_analysis.ipynb) · [Results tables](tables/)
 
 ## Research question
 
@@ -66,6 +68,8 @@ DuckDB SQL is a supporting validation and reporting layer, not the primary empir
 ## Reproducibility
 
 The executed notebook is [`notebooks/minimum_wage_youth_labour_market_analysis.ipynb`](notebooks/minimum_wage_youth_labour_market_analysis.ipynb).
+
+The complete notebook was executed in Google Colab from a clean R runtime. All 367 code cells ran and the final notebook audit passed 13 of 13 checks.
 
 The recommended environment is Google Colab with an R runtime:
 
